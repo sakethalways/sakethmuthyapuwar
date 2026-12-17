@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+# raw original photos/videos (large). Web-ready copies live in public/
+media/
